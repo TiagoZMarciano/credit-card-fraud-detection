@@ -32,7 +32,6 @@ def build_models(random_state: int = RANDOM_STATE) -> dict[str, object]:
             class_weight="balanced",
             max_iter=1_000,
             random_state=random_state,
-            n_jobs=-1,
         ),
         # `balanced_subsample` recalcula pesos por amostra bootstrap em cada árvore.
         "Random Forest": RandomForestClassifier(

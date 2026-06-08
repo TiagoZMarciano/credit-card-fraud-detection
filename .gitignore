@@ -10,6 +10,7 @@ env/
 data/*.csv
 data/raw/
 data/processed/
+notebooks/.ipynb_checkpoints/
 models/
 *.pkl
 *.joblib
